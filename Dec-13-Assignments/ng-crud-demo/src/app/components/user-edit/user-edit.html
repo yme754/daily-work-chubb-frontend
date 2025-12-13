@@ -1,0 +1,12 @@
+<h2>Edit User</h2>
+<form [formGroup]="form" (ngSubmit)="updateUser()">
+  <div>
+    <label>Name:</label>
+    <input formControlName="name" placeholder="Name">
+  </div>
+  <div>
+    <label>Email:</label>
+    <input formControlName="email" placeholder="Email">
+  </div>
+  <button type="submit">Update</button>
+</form>
